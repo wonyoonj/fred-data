@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "tga_weekly_change_billion": 60.66,
     "fed_liquidity_weekly_change_billion": 60.41,
     "fed_debt_weekly_change_billion": -57.67,
@@ -20,12 +20,12 @@
     "bank_credit_score": 77.0,
     "liquidity_index": 53.0,
     "liquidity_index_ex_bank": 50.0,
-    "dgs3mo_rate_percent": 4.34,
+    "dgs3mo_rate_percent": 4.37,
     "dgs2_rate_percent": 4.79,
     "dgs10_rate_percent": 5.01,
-    "vix": 21.67,
-    "vix_date": "2026-12-04",
-    "fear_greed": 31.97,
+    "vix": 23.26,
+    "vix_date": "2026-12-07",
+    "fear_greed": 30.63,
     "fear_greed_rating": "fear",
-    "fear_greed_date": "2026-12-08"
+    "fear_greed_date": "2026-12-09"
 }
