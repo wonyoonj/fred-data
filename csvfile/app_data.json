@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-14",
+    "date": "2026-12-16",
     "tga_weekly_change_billion": -95.18,
     "fed_liquidity_weekly_change_billion": -72.04,
     "fed_debt_weekly_change_billion": 86.28,
@@ -9,8 +9,8 @@
     "reverse_repo_rate_percent": 4.0,
     "discount_rate_percent": 4.25,
     "effr_rate_percent": 3.88,
-    "sofr_rate_percent": 4.15,
-    "sofr_effr_spread_percent": 0.27,
+    "sofr_rate_percent": 4.14,
+    "sofr_effr_spread_percent": 0.26,
     "bank_credit_balance_billion": 20196.38,
     "bank_credit_weekly_change_billion": -7.69,
     "bank_credit_4w_change_billion": 122.86,
@@ -20,12 +20,12 @@
     "bank_credit_score": 76.0,
     "liquidity_index": 74.0,
     "liquidity_index_ex_bank": 74.0,
-    "dgs3mo_rate_percent": 4.36,
-    "dgs2_rate_percent": 4.78,
-    "dgs10_rate_percent": 4.93,
-    "vix": 26.23,
-    "vix_date": "2026-12-10",
-    "fear_greed": 24.46,
+    "dgs3mo_rate_percent": 4.37,
+    "dgs2_rate_percent": 4.74,
+    "dgs10_rate_percent": 4.88,
+    "vix": 24.61,
+    "vix_date": "2026-12-14",
+    "fear_greed": 22.91,
     "fear_greed_rating": "extreme fear",
-    "fear_greed_date": "2026-12-14"
+    "fear_greed_date": "2026-12-15"
 }
